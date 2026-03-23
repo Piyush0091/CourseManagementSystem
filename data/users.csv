@@ -1,0 +1,7 @@
+id,fullName,email,password,role
+1,Admin User,admin@cms.com,admin123,ADMIN
+1774114824575,piyush gupta,piyush@gmail.com,qwerty,STUDENT
+1774114864710,rukesh shrestha,rukesh@gmail.com,qwerty,TEACHER
+1774146335627,alish shah,alish@gmail.com,qwertyu,STUDENT
+1774288034585,Ram lamichhabe,ram@gmail.com,qwerty,STUDENT
+1774288637374,shashank pandey,shashank@gmail.com,qwerty,TEACHER
